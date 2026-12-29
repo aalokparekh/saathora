@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Manrope", sans-serif;
+  background: #101214;
+  color: #f5f2ea;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+::selection {
+  background: #d99a45;
+  color: #101214;
+}
+
+button,
+a {
+  cursor: pointer;
+}
